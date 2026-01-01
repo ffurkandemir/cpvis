@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use cpvis in your research, please cite it as below."
+type: software
+title: "cpvis: Chloroplast Genome Circular Map Visualizer"
+version: 0.1.0
+date-released: 2025-12-30
+url: "https://github.com/ffurkandemir/cpvis"
+repository-code: "https://github.com/ffurkandemir/cpvis"
+license: MIT
+keywords:
+  - bioinformatics
+  - chloroplast
+  - plastome
+  - visualization
+  - genomics
+  - circular map
+abstract: >-
+  cpvis is a command-line tool for generating
+  circular maps of chloroplast genomes. It supports GenBank, EMBL,
+  and FASTA+GFF3 input formats, produces SVG/PDF/PNG output, and
+  generates LSC/SSC/IR boundary reports.
+authors:
+  - family-names: "Demir"
+    given-names: "Furkan"
+preferred-citation:
+  type: software
+  title: "cpvis: Chloroplast Genome Circular Map Visualizer"
+  version: 0.1.0
+  url: "https://github.com/ffurkandemir/cpvis"
+  authors:
+    - family-names: "Demir"
+      given-names: "Furkan"

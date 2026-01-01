@@ -1,0 +1,38 @@
+# Default gene whitelist for chloroplast genome labeling
+# Common photosynthesis genes
+rbcL
+psbA
+psbB
+psbC
+psbD
+psaA
+psaB
+
+# ATP synthase
+atpA
+atpB
+
+# NADH dehydrogenase
+ndhF
+ndhB
+ndhH
+
+# RNA polymerase
+rpoB
+rpoC2
+
+# Ribosomal RNA
+rrn16
+rrn23
+
+# Key genes
+matK
+ycf1
+ycf2
+accD
+clpP
+
+# tRNAs
+trnH-GUG
+trnK-UUU
+trnL-UAA

@@ -1,0 +1,51 @@
+{% set name = "cpvis" %}
+{% set version = "0.1.0" %}
+
+package:
+  name: {{ name|lower }}
+  version: {{ version }}
+
+source:
+  path: ..
+
+build:
+  number: 0
+  noarch: python
+  script: {{ PYTHON }} -m pip install . -vv
+  entry_points:
+    - cpvis = cpvis.cli:app
+
+requirements:
+  host:
+    - python >=3.9
+    - pip
+    - hatchling
+  run:
+    - python >=3.9
+    - biopython >=1.80
+    - typer >=0.9.0
+    - svgwrite >=1.4
+
+test:
+  imports:
+    - cpvis
+  commands:
+    - cpvis --help
+    - cpvis --version
+
+about:
+  home: https://github.com/ffurkandemir/cpvis
+  license: MIT
+  license_family: MIT
+  license_file: LICENSE
+  summary: Chloroplast genome circular map visualizer with cpvis default style
+  description: |
+    cpvis is a command-line tool for generating circular maps
+    of chloroplast genomes. It supports GenBank, EMBL,
+    and FASTA+GFF3 input formats, produces SVG/PDF/PNG output, and
+    generates LSC/SSC/IR boundary reports.
+  dev_url: https://github.com/ffurkandemir/cpvis
+
+extra:
+  recipe-maintainers:
+    - cpvis-maintainers
